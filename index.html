@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F2E7D5" />
+
+  <title>Abhishek &amp; Anchal — Wedding &amp; Reception Invitation</title>
+  <meta
+    name="description"
+    content="With warm blessings from our families, you are invited to celebrate Abhishek Asthana &amp; Anchal Srivastava's Wedding (29 Jan 2027) and Reception (31 Jan 2027) in Lucknow."
+  />
+
+  <!--
+    WhatsApp & Social Link Preview Metadata
+    TIP FOR GITHUB PAGES DEPLOYMENT:
+    Once deployed, replace "asset/web/og-share.jpg" below with your full HTTPS URL, e.g.:
+    https://yourusername.github.io/wedding-invitation/asset/web/og-share.jpg
+    and uncomment og:url with your live page URL for maximum WhatsApp preview reliability.
+  -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Abhishek &amp; Anchal Wedding Invitation" />
+  <meta property="og:title" content="Abhishek &amp; Anchal — Wedding &amp; Reception" />
+  <meta
+    property="og:description"
+    content="Join us in Lucknow · Wedding on Fri, 29 Jan 2027 &amp; Reception on Sun, 31 Jan 2027. Tap for venue directions &amp; calendar save."
+  />
+  <meta property="og:image" content="asset/web/og-share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Abhishek and Anchal holding hands in traditional wedding attire" />
+  <!-- <meta property="og:url" content="https://yourusername.github.io/wedding-invitation/" /> -->
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Abhishek &amp; Anchal — Wedding &amp; Reception" />
+  <meta
+    name="twitter:description"
+    content="29 &amp; 31 January 2027 · Lucknow. Tap to view Wedding &amp; Reception details."
+  />
+  <meta name="twitter:image" content="asset/web/og-share.jpg" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FCF9F3'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23B5894B' stroke-width='2'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='24' fill='%239C443B'%3EA%26amp;A%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preload" as="image" href="asset/web/moment-stroll.jpg" />
+  <link rel="preload" as="image" href="asset/web/hero-rings.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="gate-locked">
+  <a class="skip-link" href="#main">Skip to invitation</a>
+
+  <!-- Background Wedding Song (unlocked on entry gesture for mobile/WhatsApp browsers) -->
+  <audio id="bgMusic" loop preload="metadata" aria-hidden="true"></audio>
+
+  <!-- Clean Opening Screen (highlighted subtle photo background + music from opening) -->
+  <div class="entry-gate" id="entryGate" role="dialog" aria-modal="true" aria-labelledby="gateCoupleTitle">
+    <div class="entry-gate-backdrop" id="gateBackdrop" aria-hidden="true"></div>
+    <div class="entry-gate-scrim" aria-hidden="true"></div>
+
+    <button
+      type="button"
+      class="music-btn gate-music-btn"
+      id="gateMusicBtn"
+      aria-label="Play Mangal Rang"
+      aria-pressed="false"
+      title="Play or pause wedding music"
+    >
+      <span class="music-note" aria-hidden="true">♫</span>
+      <span class="music-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <div class="gate-content">
+      <p class="gate-eyebrow" id="gateEyebrow">Wedding Invitation</p>
+
+      <h2 class="gate-title" id="gateCoupleTitle">
+        <span id="gatePartnerOne">Abhishek</span>
+        <span class="ampersand" aria-hidden="true">&amp;</span>
+        <span class="sr-only">and</span>
+        <span id="gatePartnerTwo">Anchal</span>
+      </h2>
+
+      <p class="gate-tagline" id="gateTagline">Our forever begins here.</p>
+
+      <button type="button" class="btn-gate" id="enterInviteBtn">
+        <span id="enterInviteText">Enter Invitation</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Light Sticky Topbar -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-text" id="navMonogram">A &amp; A</span>
+      </a>
+
+      <nav class="topnav" aria-label="Invitation sections">
+        <a href="#celebrations" class="nav-link">Celebrations</a>
+        <a href="#moments" class="nav-link">Moments</a>
+        <a href="#families" class="nav-link">Families</a>
+      </nav>
+
+      <button
+        type="button"
+        class="music-btn"
+        id="musicBtn"
+        aria-label="Play Mangal Rang"
+        aria-pressed="false"
+        title="Play or pause wedding music"
+      >
+        <span class="music-note" aria-hidden="true">♫</span>
+        <span class="music-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Cover (Warm Candlelight Parchment: Names -> Elevated Portrait -> Details) -->
+    <section class="hero light-band" id="top">
+      <div class="container hero-stack">
+        <div class="hero-heading-block">
+          <p class="eyebrow" id="heroEyebrow">Together with our families</p>
+
+          <h1 class="couple-title" id="coupleTitle">
+            <span id="partnerOne">Abhishek</span>
+            <span class="ampersand" aria-hidden="true">&amp;</span>
+            <span class="sr-only">and</span>
+            <span id="partnerTwo">Anchal</span>
+          </h1>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="arch-frame">
+            <img
+              id="heroImage"
+              src="asset/web/hero-rings.jpg"
+              alt="Abhishek and Anchal holding their engagement rings together in warm evening light"
+              width="900"
+              height="1200"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </figure>
+        </div>
+
+        <div class="hero-details-block">
+          <div class="hero-ornament" aria-hidden="true">
+            <span></span>
+            <span>✦</span>
+            <span></span>
+          </div>
+
+          <p class="hero-subtitle" id="heroSubtitle">
+            We joyfully invite you to join us for our Wedding &amp; Reception on 29 &amp; 31 January 2027 in Lucknow.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#celebrations" class="btn btn-primary">
+              <span>View Celebrations</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Featured Celebrations (Warm Champagne Cream) -->
+    <section class="section cream-band" id="celebrations">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <p class="eyebrow">Two Celebrations</p>
+          <h2 class="section-title">Wedding &amp; Reception</h2>
+          <p class="section-lead">
+            Join us for both ceremonies. View venue directions or save either date to your calendar.
+          </p>
+        </div>
+
+        <div class="celebrations-grid" id="celebrationsGrid">
+          <!-- Populated cleanly from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Moments Gallery (Warm Light Ivory) -->
+    <section class="section light-band" id="moments">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <p class="eyebrow">Moments</p>
+            <h2 class="section-title">Pieces of our story</h2>
+          </div>
+          <p class="section-hint">Tap any photo to enlarge</p>
+        </div>
+
+        <div class="moments-track" id="momentsTrack" role="list">
+          <!-- Populated cleanly from config.js -->
+        </div>
+
+        <div class="moments-dots" id="momentsDots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Families & Blessing Note (Warm Champagne Cream) -->
+    <section class="section cream-band" id="families">
+      <div class="container families-wrap">
+        <div class="section-header section-header--center reveal">
+          <p class="eyebrow" id="familyEyebrow">With Love &amp; Blessings</p>
+          <h2 class="section-title" id="familiesTitle">Our Families</h2>
+          <p class="section-lead" id="familiesNoteBody"></p>
+        </div>
+
+        <div class="hosts-grid reveal" id="hostsGrid">
+          <!-- Populated cleanly from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown (Warm Light Ivory) -->
+    <section class="section countdown-band light-band" id="countdown" aria-label="Wedding countdown">
+      <div class="container countdown-inner reveal">
+        <p class="eyebrow" id="countdownEyebrow">Save The Dates</p>
+        <h2 class="section-title" id="countdownHeading">Counting down to the celebrations</h2>
+        <p class="countdown-note" id="countdownNote">29 &amp; 31 January 2027 · Lucknow</p>
+
+        <div class="countdown-grid" role="timer" aria-live="off">
+          <div class="count-cell">
+            <span class="count-num" id="cdDays">00</span>
+            <span class="count-label">Days</span>
+          </div>
+          <div class="count-cell">
+            <span class="count-num" id="cdHours">00</span>
+            <span class="count-label">Hours</span>
+          </div>
+          <div class="count-cell">
+            <span class="count-num" id="cdMinutes">00</span>
+            <span class="count-label">Minutes</span>
+          </div>
+          <div class="count-cell">
+            <span class="count-num" id="cdSeconds">00</span>
+            <span class="count-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Light Footer -->
+  <footer class="site-footer cream-band">
+    <div class="container footer-inner">
+      <div class="ornament-rule" aria-hidden="true">
+        <span></span>
+        <span class="ornament-dot">✦</span>
+        <span></span>
+      </div>
+
+      <p class="footer-monogram" id="footerMonogram">A &amp; A</p>
+      <p class="footer-couple" id="footerCouple">Abhishek &amp; Anchal</p>
+      <p class="footer-meta" id="footerMeta">29 &amp; 31 January 2027 · Lucknow</p>
+      <p class="footer-closing" id="footerClosing">
+        Your presence and blessings mean the world to us.
+      </p>
+
+      <div class="footer-links">
+        <button type="button" class="footer-action-link" id="footerMusicBtn">
+          <span aria-hidden="true">♫</span>
+          <span id="footerMusicLabel">Play Mangal Rang</span>
+        </button>
+        <button type="button" class="footer-action-link" id="shareInviteBtn">
+          <span id="shareInviteLabel">Share Invitation</span>
+        </button>
+        <a class="footer-action-link" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Venue Directions Modal -->
+  <dialog class="modal-dialog" id="venueDialog" aria-labelledby="venueDialogTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <p class="eyebrow" id="venueDialogBadge">Celebration Venue</p>
+        <button type="button" class="icon-close" id="venueDialogClose" aria-label="Close venue details">✕</button>
+      </div>
+      <h3 class="modal-title" id="venueDialogTitle">Venue Name</h3>
+      <p class="modal-subtitle" id="venueDialogDate"></p>
+
+      <div class="venue-details-box">
+        <p class="venue-line" id="venueDialogAddress"></p>
+        <p class="venue-line venue-line--muted" id="venueDialogCity"></p>
+        <div class="venue-tips">
+          <p><strong>Landmark:</strong> <span id="venueDialogLandmark"></span></p>
+          <p><strong>Parking:</strong> <span id="venueDialogParking"></span></p>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a
+          id="venueDialogMapLink"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Open Google Maps ↗
+        </a>
+        <button type="button" class="btn btn-outline" id="copyVenueBtn">Copy Address</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Curated Moments Lightbox -->
+  <dialog class="lightbox-dialog" id="lightboxDialog" aria-label="Photo gallery viewer">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span class="lightbox-counter" id="lightboxCounter">1 / 3</span>
+        <button type="button" class="icon-close icon-close--light" id="lightboxClose" aria-label="Close photo">✕</button>
+      </div>
+
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+      </figure>
+
+      <div class="lightbox-nav">
+        <button type="button" class="lightbox-arrow" id="lightboxPrev" aria-label="Previous photo">← Prev</button>
+        <button type="button" class="lightbox-arrow" id="lightboxNext" aria-label="Next photo">Next →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
